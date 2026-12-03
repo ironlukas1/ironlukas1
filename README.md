@@ -1,6 +1,48 @@
-# hello there
-My name is Luke and I’m currently studying programming. <br>
-I’m currently working on a stuff with my friends and some small side projects by myself related mostly to Linux. <br>
-I’m currently learning C#, C, Python, bash, Linux, webdev and cybersecurity. <br>
-I’m looking for help with fullstack webdev and cybersecurity knowledge and principles! <br>
-If you wanna reach me try Discord! My username is lunix.dev 
+# Hi, I'm Lukáš 👋
+
+Programming student at **SPŠE Hálova** in Bratislava. I work with AI every day, from
+Claude Code in my own workflow to a **fully local, Slovak-speaking voice assistant**
+running on servers I set up and run myself.
+
+- 🔧 Now: AI, automation, web and data at **Carbone Company**
+- 🎯 Looking for: a paid internship where I can put AI into real production and learn from experienced people
+- 🖥️ Hobby: a homelab with ~70 containers and two GPUs for local AI
+
+## Featured
+
+| project | what it is | built with |
+|---|---|---|
+| 🎙️ **[jarvis-voice](https://github.com/ironlukas1/jarvis-voice)** | Local voice assistant for my family's house: hears, thinks and speaks Slovak without the cloud. Cut response time from **~37 s to ~1 s**; models picked by benchmarking Slovak, not leaderboards. | Python · Whisper · Qwen3 · Piper · Home Assistant · llama.cpp |
+| 🏠 **[homelab](https://github.com/ironlukas1/homelab)** | ~70 containers, 2 GPUs, nightly backups, and an AI agent that investigates alerts and fixes what it's allowed to before it pings me. | Linux · Docker · Traefik · Prometheus · n8n |
+| 🎨 **[yaswitch](https://github.com/ironlukas1/yaswitch)** | Re-themes a whole Wayland desktop in one transaction, with rollback; builds palettes from your wallpaper. | Rust · Shell |
+| 👕 **[clothes-picker](https://github.com/ironlukas1/clothes-picker)** | Outfit-of-the-day Android app + widget. One photo adds a piece of clothing: background removed, tagged by a local vision model. | TypeScript · Bun · Expo · SQLite |
+| 🍽️ **[menufy](https://github.com/ironlukas1/menufy)** | Restaurant discovery app, team project. | React · Supabase · Leaflet |
+| 🎮 **[EchoesOfEmberfield](https://github.com/ironlukas1/EchoesOfEmberfield)** | 2D top-down pixel game, team project. | C# |
+| 📝 **[n-notes](https://github.com/ironlukas1/n-notes)** | Per-project notes from the terminal. | Shell |
+
+## Toolbox
+
+![Claude](https://img.shields.io/badge/Claude%20%26%20Claude%20Code-D97757?logo=anthropic&logoColor=white)
+![Local LLMs](https://img.shields.io/badge/local%20LLMs-llama.cpp%20%C2%B7%20Ollama-black)
+![MCP](https://img.shields.io/badge/MCP-agents-555)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Bash](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?logo=homeassistant&logoColor=white)
+
+**Data:** collecting and cleaning data, PDF processing, Excel / Google Sheets, reports ·
+**Automation:** Python (PyAutoGUI, OpenCV), n8n
+
+## Also
+
+- 🛠️ Volunteer server admin at **Model Conferences Slovakia** (2025): Azure, Linux, self-hosted services
+- 🛒 Freelance WordPress / WooCommerce audits
+- 🗣️ Slovak (native) · English (fluent) · Czech · some Spanish and German
+
+💬 Discord: **lunix.dev**
