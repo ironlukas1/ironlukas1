@@ -1,57 +1,33 @@
-# Hi, I'm Lukáš 👋
+### lukáš
 
-Programming student at **SPŠE Hálova** in Bratislava. I work with AI every day, from
-Claude Code in my own workflow to a **fully local, Slovak-speaking voice assistant**
-running on servers I set up and run myself.
+Student in Bratislava (SPŠE Hálova). I write small, oddly specific software and run it
+on a server that lives at my uncle's house, so a reboot sometimes means a phone call.
 
-- 🔧 Now: AI, automation, web and data at **Carbone Company**
-- 🎯 Looking for: a paid internship where I can put AI into real production and learn from experienced people
-- 🖥️ Hobby: a homelab with ~70 containers and two GPUs for local AI
-- 🚀 Shipping: everything below runs in production on my own server, used daily
+Things I learned the hard way:
 
-## Featured
+- ask most local LLMs to speak Slovak and they answer in Polish
+- Docker-published ports walk straight past your firewall
+- leave SSH passwords on and bots will try ~194,000 of them
 
-| project | what it is | built with |
-|---|---|---|
-| 🎙️ **[jarvis-voice](https://github.com/ironlukas1/jarvis-voice)** | Local voice assistant for my family's house: hears, thinks and speaks Slovak without the cloud. Cut response time from **~37 s to ~1 s**; models picked by benchmarking Slovak, not leaderboards. | Python · Whisper · Qwen3 · Piper · Home Assistant · llama.cpp |
-| 🤖 **[big-g](https://github.com/ironlukas1/big-g)** | Proactive personal AI agent on Telegram: 69 tools, 2 MCP servers, 15 scheduled jobs. Briefs me before school, fixes homelab alerts through an allowlisted API, sorts my inbox. ~300 runs in its first week for **$1.31**. | n8n · MCP · Python · Docker |
-| 🪐 **[space](https://github.com/ironlukas1/space)** | Web desktop for my server: windows, files, terminal, app store, Docker and VMs in one tab. VM screens streamed as WebRTC video, encoded on the iGPU. **39 releases in 7 weeks.** | TypeScript · Bun · React · Go · WebRTC |
-| 🧾 **[online-firma.sk](https://online-firma.sk)** | Live web app for small businesses: AI reads receipts, invoices and bank statements and turns them into accounting imports (POHODA XML, camt.053). Local vision LLM on my GPU, cloud fallback. | Node.js · SQLite · vision LLMs · Docker |
-| 🔎 **[kuv-transparency](https://github.com/ironlukas1/kuv-transparency)** | OpenData Heroes hackathon tool for Transparency International Slovensko: reads verification PDFs in the public RPVS register and flags companies whose "beneficial owner" is really just their management. Revived in Dec 2026 for the register's new API. | Python · FastAPI · PostgreSQL · React · Cytoscape.js |
-| 🏠 **[homelab](https://github.com/ironlukas1/homelab)** | ~70 containers, 2 GPUs, nightly backups, and an AI agent that investigates alerts and fixes what it's allowed to before it pings me. | Linux · Docker · Traefik · Prometheus · n8n |
-| 🎨 **[yaswitch](https://github.com/ironlukas1/yaswitch)** | Re-themes a whole Wayland desktop in one transaction, with rollback; builds palettes from your wallpaper. | Rust · Shell |
-| 👕 **[clothes-picker](https://github.com/ironlukas1/clothes-picker)** | Outfit-of-the-day Android app + widget. One photo adds a piece of clothing: background removed, tagged by a local vision model. | TypeScript · Bun · Expo · SQLite |
-| 🎧 **[ytnv](https://github.com/ironlukas1/ytnv)** | Audio-first YouTube in the terminal: your real home feed, subscriptions and playlists as plain lists, played through mpv. | Python · Textual · mpv |
-| 🍽️ **[menufy](https://github.com/ironlukas1/menufy)** | Restaurant discovery app, team project. | React · Supabase · Leaflet |
-| 🎮 **[EchoesOfEmberfield](https://github.com/ironlukas1/EchoesOfEmberfield)** | 2D top-down pixel game, team project. | C# |
-| 📝 **[n-notes](https://github.com/ironlukas1/n-notes)** | Per-project notes from the terminal. | Shell |
-| ✂️ **[misaligned](https://github.com/ironlukas1/misaligned)** | Website of our junior hackathon team: print-shop look, draggable project cards with live mini demos, no framework. | HTML · CSS · JS |
+### things I made
 
-## Toolbox
+| | |
+|---|---|
+| [space](https://github.com/ironlukas1/space) | a web desktop for that server: windows, terminal, app store, VMs streamed over WebRTC. 39 releases in 7 weeks |
+| [jarvis-voice](https://github.com/ironlukas1/jarvis-voice) | a voice assistant for my family's house that speaks Slovak and runs locally. 37 s to answer, then 1 s |
+| [big-g](https://github.com/ironlukas1/big-g) | a Telegram bot that fixes the server before telling me it broke. $1.31 for its first 6 days |
+| [kuv-transparency](https://github.com/ironlukas1/kuv-transparency) | hackathon tool: finds companies whose "owner" in the state register is just their management |
+| [yaswitch](https://github.com/ironlukas1/yaswitch) | re-themes my whole Wayland desktop from the wallpaper. Rust |
+| [ytnv](https://github.com/ironlukas1/ytnv) | YouTube in the terminal, audio only, because I never watch the video |
+| [clothes-picker](https://github.com/ironlukas1/clothes-picker) | a widget that picks my outfit from the weather and what's not in the laundry |
+| [online-firma.sk](https://online-firma.sk) | receipts and bank statements in, accounting imports out. Live, for small Slovak firms |
+| [homelab](https://github.com/ironlukas1/homelab) | the ~70 containers all of the above runs on |
+| [misaligned](https://github.com/ironlukas1/misaligned) | our hackathon team's site. You can drag the cards around |
 
-![Claude](https://img.shields.io/badge/Claude%20%26%20Claude%20Code-D97757?logo=anthropic&logoColor=white)
-![Local LLMs](https://img.shields.io/badge/local%20LLMs-llama.cpp%20%C2%B7%20Ollama-black)
-![MCP](https://img.shields.io/badge/MCP-agents-555)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![Bash](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?logo=homeassistant&logoColor=white)
+Also: [menufy](https://github.com/ironlukas1/menufy) and [EchoesOfEmberfield](https://github.com/ironlukas1/EchoesOfEmberfield) (team projects), [n-notes](https://github.com/ironlukas1/n-notes) (notes from the terminal).
 
-**Data:** collecting and cleaning data, PDF processing, Excel / Google Sheets, reports ·
-**Automation:** Python (PyAutoGUI, OpenCV), n8n
+Mostly Python, TypeScript and Rust; Go when it has to be fast, C# when school says so,
+and far too much YAML. Right now: automation and data at Carbone Company. Open to a paid
+internship.
 
-## Also
-
-- 🛠️ Volunteer server admin at **Model Conferences Slovakia** (2025): Azure, Linux, self-hosted services
-- 🛒 Freelance WordPress / WooCommerce audits
-- 🗣️ Slovak (native) · English (fluent) · Czech · some Spanish and German
-
-💬 Discord: **lunix.dev**
+Slovak · English · Czech · un poco de español · Discord **lunix.dev**
